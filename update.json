@@ -2,24 +2,24 @@
   "schema": 1,
   "channels": {
     "beta": {
-      "versionCode": 61,
-      "versionName": "1.0.0-beta61",
-      "apk": "https://github.com/h3x4d3x4/Observio-Android-Releases/releases/download/v1.0.0-beta61/Observio-Android-1.0.0-beta61.apk",
-      "sha256": "70b69e7dd733e5408f5b375f2375f41a95e1c88b327ff606aa0b9fb53948d39c",
-      "size": 36252536,
+      "versionCode": 62,
+      "versionName": "1.0.0-beta62",
+      "apk": "https://github.com/h3x4d3x4/Observio-Android-Releases/releases/download/v1.0.0-beta62/Observio-Android-1.0.0-beta62.apk",
+      "sha256": "6fe78a5c714622c1d807c18de2c70690f39f9ee8149001c62c486881791099fb",
+      "size": 36279464,
       "minSdk": 26,
-      "published": "2026-11-27",
-      "notes": "**New in beta61**\n- Simpler Settings on TV: one panel on the right with ten plain categories, all visible at once. Each setting's explanation shows in full beside the panel, and rarely used options moved to the More pages (nothing was removed).\n- A quicker start: one welcome card with Accept and Start, and the remote's main keys shown once on a small card over the first channel you watch. Adding a provider with the remote now goes straight to Live TV and says how many channels were added.\n- Search on TV starts on the letters, shows your recent searches above the results, and offers Voice Search first where the TV has it.\n- Fixed: Back from a film's player returns to the poster you opened, in Search, Movies, Series and My List; holding ← in a panel no longer closes several levels at once; Quick Controls and Settings agree on what your TV and receiver accept.\n- Leaving a film or an episode with Back now stops it, so it no longer plays on unseen behind the page; Resume starts where you left. Quick key presses at the end of a row stay in that row.",
+      "published": "2026-12-01",
+      "notes": "**New in beta62**\n- Live TV on TV is now one screen: the picture and the programme you're on at the top, and your channels with their schedule across the whole width below.\n- Press OK to watch a channel in the picture at the top and OK again for full screen; press ← at the start of a row to change group, and the Guide key (or green) for other days and the full Guide.\n- Back from the player still lands on the channel you were watching, in its group; channel versions, hidden, locked and adult channels work as before.\n- Faster on slower boxes: the new screen shows programme names sooner after a cold start and does less work per key press than the old Guide.\n- Fixed: Picture & Sound in Settings opens without a pause; frame-rate matching follows the mode your TV is in now, so a film after a 24 Hz one switches as it should; Details and Guide sources show a clear message when there is nothing to show.",
       "apks": {
         "arm64-v8a": {
-          "apk": "https://github.com/h3x4d3x4/Observio-Android-Releases/releases/download/v1.0.0-beta61/Observio-Android-1.0.0-beta61-arm64-v8a.apk",
-          "sha256": "a896a2d8e7ddf253f54aac7774d93eaa69c741e493850ea1f0bc4cec7affd870",
-          "size": 22373947
+          "apk": "https://github.com/h3x4d3x4/Observio-Android-Releases/releases/download/v1.0.0-beta62/Observio-Android-1.0.0-beta62-arm64-v8a.apk",
+          "sha256": "606559c936d42497f119541f2aeca7cd1c484250bf0b7e1bf1585bf0c6bc0242",
+          "size": 22400875
         },
         "armeabi-v7a": {
-          "apk": "https://github.com/h3x4d3x4/Observio-Android-Releases/releases/download/v1.0.0-beta61/Observio-Android-1.0.0-beta61-armeabi-v7a.apk",
-          "sha256": "97aa4cc7805a43a7d85a9a98af0df8ac9314ed2120ec71c3bb012bf9bd8be3b3",
-          "size": 20766893
+          "apk": "https://github.com/h3x4d3x4/Observio-Android-Releases/releases/download/v1.0.0-beta62/Observio-Android-1.0.0-beta62-armeabi-v7a.apk",
+          "sha256": "66770e295ec88fe0407be3de809878afdcc7b46192e96a1073973c7e5e68a47d",
+          "size": 20793821
         }
       }
     }
