@@ -2,24 +2,24 @@
   "schema": 1,
   "channels": {
     "beta": {
-      "versionCode": 66,
-      "versionName": "1.0.0-beta66",
-      "apk": "https://github.com/h3x4d3x4/Observio-Android-Releases/releases/download/v1.0.0-beta66/Observio-Android-1.0.0-beta66.apk",
-      "sha256": "63236a427f6ef5aac68d24ef86d8135b9d9d100d8362f6f3f751af52eb7a6921",
-      "size": 36362816,
+      "versionCode": 67,
+      "versionName": "1.0.0-beta67",
+      "apk": "https://github.com/h3x4d3x4/Observio-Android-Releases/releases/download/v1.0.0-beta67/Observio-Android-1.0.0-beta67.apk",
+      "sha256": "9a12c87685183c90b5c02107a0b647e90eac168bb9e0d86d23483b9f15c23f0d",
+      "size": 36370476,
       "minSdk": 26,
       "published": "2026-12-03",
-      "notes": "**New in beta66**\n- The side menu is gone. ← at the left edge, or Back, opens a column of sections: Search, Live TV, TV Guide, Movies, Series, My List and Settings, with your profile and provider at the foot. In the player it sits left of the groups: ← walks from channels to groups to sections, and → walks back.\n- Recordings are now in My List. An empty My List, Recordings or Reminders page offers a button to the TV Guide, and the player's OK menu shows Recordings only when you have some.\n- Settings fills the screen: the categories on the left with a few words about each, and their rows on the right with the explanation under the name and the value at the right edge. Opened from the player, Back still returns to the picture.",
+      "notes": "**New in beta67**\n- Live TV is now the picture itself: choosing Live TV opens the channel you were watching full screen with the channel list over it. Back from a channel opens that list on the channel's group; Back again opens the sections, and once more offers to leave Observio.\n- One TV Guide over the picture: groups, what's on now by kind (Movies, Sports, News, Kids) and the days sit in a row on top, one ↑ away from the programmes. Under the programme's details are buttons for what you can do with it.\n- Search lists its results in rows: Channels, On Now, Later Today, Movies and Series first, then other days on TV.\n- Key hints in the Guide show on the first visits only and never cover the programme you are on.",
       "apks": {
         "arm64-v8a": {
-          "apk": "https://github.com/h3x4d3x4/Observio-Android-Releases/releases/download/v1.0.0-beta66/Observio-Android-1.0.0-beta66-arm64-v8a.apk",
-          "sha256": "5aaa23d5c6869ca4aa48e34ffb9bb94a1616b51b98bcf57c3a6dced69a285abe",
-          "size": 22484227
+          "apk": "https://github.com/h3x4d3x4/Observio-Android-Releases/releases/download/v1.0.0-beta67/Observio-Android-1.0.0-beta67-arm64-v8a.apk",
+          "sha256": "8a53e3c2b7b172ee817f7c288f5ba996f400e61166ea190fa05cc371807dc77a",
+          "size": 22491887
         },
         "armeabi-v7a": {
-          "apk": "https://github.com/h3x4d3x4/Observio-Android-Releases/releases/download/v1.0.0-beta66/Observio-Android-1.0.0-beta66-armeabi-v7a.apk",
-          "sha256": "39fb94750e42f1dda9a7f0ba11cac31462b95e46b3fc2bb56844997c1274d749",
-          "size": 20877173
+          "apk": "https://github.com/h3x4d3x4/Observio-Android-Releases/releases/download/v1.0.0-beta67/Observio-Android-1.0.0-beta67-armeabi-v7a.apk",
+          "sha256": "16a5bb1d845489fb0b85c039bd68e8ba5b2c5e48efed746580fe628382f1ebd6",
+          "size": 20884833
         }
       }
     }
