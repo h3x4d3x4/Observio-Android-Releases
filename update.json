@@ -2,24 +2,24 @@
   "schema": 1,
   "channels": {
     "beta": {
-      "versionCode": 62,
-      "versionName": "1.0.0-beta62",
-      "apk": "https://github.com/h3x4d3x4/Observio-Android-Releases/releases/download/v1.0.0-beta62/Observio-Android-1.0.0-beta62.apk",
-      "sha256": "6fe78a5c714622c1d807c18de2c70690f39f9ee8149001c62c486881791099fb",
-      "size": 36279464,
+      "versionCode": 64,
+      "versionName": "1.0.0-beta64",
+      "apk": "https://github.com/h3x4d3x4/Observio-Android-Releases/releases/download/v1.0.0-beta64/Observio-Android-1.0.0-beta64.apk",
+      "sha256": "163c3a3226ec5e16c9d2fac5f7e1498d206aae128220db17b4f7a5d0ce33eb53",
+      "size": 36327596,
       "minSdk": 26,
-      "published": "2026-12-01",
-      "notes": "**New in beta62**\n- Live TV on TV is now one screen: the picture and the programme you're on at the top, and your channels with their schedule across the whole width below.\n- Press OK to watch a channel in the picture at the top and OK again for full screen; press ← at the start of a row to change group, and the Guide key (or green) for other days and the full Guide.\n- Back from the player still lands on the channel you were watching, in its group; channel versions, hidden, locked and adult channels work as before.\n- Faster on slower boxes: the new screen shows programme names sooner after a cold start and does less work per key press than the old Guide.\n- Fixed: Picture & Sound in Settings opens without a pause; frame-rate matching follows the mode your TV is in now, so a film after a 24 Hz one switches as it should; Details and Guide sources show a clear message when there is nothing to show.",
+      "published": "2026-12-03",
+      "notes": "**New in beta64**\n- The channel list over the picture (← in the player) now opens with its channels already there instead of empty for a few seconds. Every channel shows what's on now under its name, with a thin progress line, and the selected channel also shows the minutes left.\n- Rest on a channel in that list and its schedule and programme card open by themselves; the days sit in a row at the top of the schedule, and the card shows the description and says what OK and holding OK do. To open the schedule with Right as before, turn off Schedule Opens by Itself in Settings › Guide & Channels.\n- The list is slightly see-through and slides in. Reduce Motion turns the slide off, and it is now on by default on boxes with less memory.\n- Interface Size in Settings › Appearance: Standard is now a little bigger, and the previous size stays as Classic. Watching a live programme from its beginning is now called From Start everywhere.\n- Hidden groups are now hidden everywhere: their channels leave All Channels and its count, search, the Guide and numbering by position. They stay in their own group and in Manage Groups, so you can show them again; Favorites and your provider's channel numbers don't change.\n- Tidier Guide and Live TV: one layout with eight rows on both, clearer day circles, one progress bar, long names that fit better, initials for channels without a logo and the minutes left in the programme on air. Search on TV brings you back to the key or result you left.",
       "apks": {
         "arm64-v8a": {
-          "apk": "https://github.com/h3x4d3x4/Observio-Android-Releases/releases/download/v1.0.0-beta62/Observio-Android-1.0.0-beta62-arm64-v8a.apk",
-          "sha256": "606559c936d42497f119541f2aeca7cd1c484250bf0b7e1bf1585bf0c6bc0242",
-          "size": 22400875
+          "apk": "https://github.com/h3x4d3x4/Observio-Android-Releases/releases/download/v1.0.0-beta64/Observio-Android-1.0.0-beta64-arm64-v8a.apk",
+          "sha256": "0932341749ffd16a54760d7b8ff691633b5636e572fc805340b11b394c41ed77",
+          "size": 22449007
         },
         "armeabi-v7a": {
-          "apk": "https://github.com/h3x4d3x4/Observio-Android-Releases/releases/download/v1.0.0-beta62/Observio-Android-1.0.0-beta62-armeabi-v7a.apk",
-          "sha256": "66770e295ec88fe0407be3de809878afdcc7b46192e96a1073973c7e5e68a47d",
-          "size": 20793821
+          "apk": "https://github.com/h3x4d3x4/Observio-Android-Releases/releases/download/v1.0.0-beta64/Observio-Android-1.0.0-beta64-armeabi-v7a.apk",
+          "sha256": "39259fc621a41ab53e0d7ac01e309a5baa8c9e2ed2ea7f3429743b6b28cc649f",
+          "size": 20841953
         }
       }
     }
