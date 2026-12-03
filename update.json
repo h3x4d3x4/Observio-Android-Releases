@@ -2,24 +2,24 @@
   "schema": 1,
   "channels": {
     "beta": {
-      "versionCode": 65,
-      "versionName": "1.0.0-beta65",
-      "apk": "https://github.com/h3x4d3x4/Observio-Android-Releases/releases/download/v1.0.0-beta65/Observio-Android-1.0.0-beta65.apk",
-      "sha256": "bb5c1a6b4cc6cdd886277c59b659affdd940bf35b6b19f619abc1e7e2075c960",
-      "size": 36352216,
+      "versionCode": 66,
+      "versionName": "1.0.0-beta66",
+      "apk": "https://github.com/h3x4d3x4/Observio-Android-Releases/releases/download/v1.0.0-beta66/Observio-Android-1.0.0-beta66.apk",
+      "sha256": "63236a427f6ef5aac68d24ef86d8135b9d9d100d8362f6f3f751af52eb7a6921",
+      "size": 36362816,
       "minSdk": 26,
       "published": "2026-12-03",
-      "notes": "**New in beta65**\n- Press OK in the player for two rows: places on top (TV Guide, Channels, Favorites, History, Search and your last three channels with what's on) and this channel's settings below with their values (Version, Audio, Subtitles, Picture, From Start, Remind Me, Sleep Timer, More). OK changes a setting on the spot or opens a short list above it.\n- Hold OK, or choose More, for one options panel: Picture, Sound, Subtitles, Playback, Organize and About. Favorite, Show in Guide and More Like This are under Organize; Remote Guide and Settings are at the end of Playback.\n- → in the player now goes back to the last channel, and holding → shows the programme card. To keep the old order, turn off → Last Channel in Settings › Remote Control.\n- CH+ and CH− now page through the Quick Channel List, History, Settings and the options panel instead of changing the channel, and ⏪ ⏩ move a day in the Guide.",
+      "notes": "**New in beta66**\n- The side menu is gone. ← at the left edge, or Back, opens a column of sections: Search, Live TV, TV Guide, Movies, Series, My List and Settings, with your profile and provider at the foot. In the player it sits left of the groups: ← walks from channels to groups to sections, and → walks back.\n- Recordings are now in My List. An empty My List, Recordings or Reminders page offers a button to the TV Guide, and the player's OK menu shows Recordings only when you have some.\n- Settings fills the screen: the categories on the left with a few words about each, and their rows on the right with the explanation under the name and the value at the right edge. Opened from the player, Back still returns to the picture.",
       "apks": {
         "arm64-v8a": {
-          "apk": "https://github.com/h3x4d3x4/Observio-Android-Releases/releases/download/v1.0.0-beta65/Observio-Android-1.0.0-beta65-arm64-v8a.apk",
-          "sha256": "8eea92ef4a6473af6a805ab587b9f1dc9db01199fb5f2aa06ff2372064460411",
-          "size": 22473627
+          "apk": "https://github.com/h3x4d3x4/Observio-Android-Releases/releases/download/v1.0.0-beta66/Observio-Android-1.0.0-beta66-arm64-v8a.apk",
+          "sha256": "5aaa23d5c6869ca4aa48e34ffb9bb94a1616b51b98bcf57c3a6dced69a285abe",
+          "size": 22484227
         },
         "armeabi-v7a": {
-          "apk": "https://github.com/h3x4d3x4/Observio-Android-Releases/releases/download/v1.0.0-beta65/Observio-Android-1.0.0-beta65-armeabi-v7a.apk",
-          "sha256": "f7d36fc0e8e79389b74f101675950b08ac74f7b5c68dff0034e9d886e13ef3b7",
-          "size": 20866573
+          "apk": "https://github.com/h3x4d3x4/Observio-Android-Releases/releases/download/v1.0.0-beta66/Observio-Android-1.0.0-beta66-armeabi-v7a.apk",
+          "sha256": "39fb94750e42f1dda9a7f0ba11cac31462b95e46b3fc2bb56844997c1274d749",
+          "size": 20877173
         }
       }
     }
