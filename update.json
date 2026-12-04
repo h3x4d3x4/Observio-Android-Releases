@@ -2,24 +2,24 @@
   "schema": 1,
   "channels": {
     "beta": {
-      "versionCode": 68,
-      "versionName": "1.0.0-beta68",
-      "apk": "https://github.com/h3x4d3x4/Observio-Android-Releases/releases/download/v1.0.0-beta68/Observio-Android-1.0.0-beta68.apk",
-      "sha256": "f8c5d960dc252df4e85e43d6702cfed5f78421e47b696d0d4695eab7cb19d4b4",
-      "size": 36375192,
+      "versionCode": 69,
+      "versionName": "1.0.0-beta69",
+      "apk": "https://github.com/h3x4d3x4/Observio-Android-Releases/releases/download/v1.0.0-beta69/Observio-Android-1.0.0-beta69.apk",
+      "sha256": "9f61e91220018aa7ce27f907b7dd90962e4f5c66b0254351d8c9b30b53c37ea3",
+      "size": 36375924,
       "minSdk": 26,
       "published": "2026-12-04",
-      "notes": "**New in beta68**\n- Movies and Series keep their categories in a column on the left with a count beside each: Continue Watching, Recently Added, All, then the provider's own. Rest on a title and the top of the screen shows its year, length, genre, rating and plot.\n- Six posters across, always whole rows. Sort and Search sit at the top right, and the order you pick is remembered separately for Movies and Series.\n- A film's page fills its lower half with More Like This, from the same category when nothing else is known.",
+      "notes": "**New in beta69**\n- Movies, Series and Search run smoother right after an update.",
       "apks": {
         "arm64-v8a": {
-          "apk": "https://github.com/h3x4d3x4/Observio-Android-Releases/releases/download/v1.0.0-beta68/Observio-Android-1.0.0-beta68-arm64-v8a.apk",
-          "sha256": "2a3cd3916e42fbd10673d4b85a5291eed0be8adad0d9b9e1657cd0e0b84ab20e",
-          "size": 22496603
+          "apk": "https://github.com/h3x4d3x4/Observio-Android-Releases/releases/download/v1.0.0-beta69/Observio-Android-1.0.0-beta69-arm64-v8a.apk",
+          "sha256": "99439742a284833feedafb1a3a2eb522643932168f9d581e0fc8cc5eadf8d692",
+          "size": 22497335
         },
         "armeabi-v7a": {
-          "apk": "https://github.com/h3x4d3x4/Observio-Android-Releases/releases/download/v1.0.0-beta68/Observio-Android-1.0.0-beta68-armeabi-v7a.apk",
-          "sha256": "8040d96996c19e2f631a371dd076ee9c28c1e33af43a32bd83be189835f5b1e4",
-          "size": 20889549
+          "apk": "https://github.com/h3x4d3x4/Observio-Android-Releases/releases/download/v1.0.0-beta69/Observio-Android-1.0.0-beta69-armeabi-v7a.apk",
+          "sha256": "b65c3eb3fd3c0b7e1b960ef395e7499db114526b43967d0f6d24dbfabfb270d6",
+          "size": 20890281
         }
       }
     }
