@@ -2,24 +2,24 @@
   "schema": 1,
   "channels": {
     "beta": {
-      "versionCode": 67,
-      "versionName": "1.0.0-beta67",
-      "apk": "https://github.com/h3x4d3x4/Observio-Android-Releases/releases/download/v1.0.0-beta67/Observio-Android-1.0.0-beta67.apk",
-      "sha256": "9a12c87685183c90b5c02107a0b647e90eac168bb9e0d86d23483b9f15c23f0d",
-      "size": 36370476,
+      "versionCode": 68,
+      "versionName": "1.0.0-beta68",
+      "apk": "https://github.com/h3x4d3x4/Observio-Android-Releases/releases/download/v1.0.0-beta68/Observio-Android-1.0.0-beta68.apk",
+      "sha256": "f8c5d960dc252df4e85e43d6702cfed5f78421e47b696d0d4695eab7cb19d4b4",
+      "size": 36375192,
       "minSdk": 26,
-      "published": "2026-12-03",
-      "notes": "**New in beta67**\n- Live TV is now the picture itself: choosing Live TV opens the channel you were watching full screen with the channel list over it. Back from a channel opens that list on the channel's group; Back again opens the sections, and once more offers to leave Observio.\n- One TV Guide over the picture: groups, what's on now by kind (Movies, Sports, News, Kids) and the days sit in a row on top, one ↑ away from the programmes. Under the programme's details are buttons for what you can do with it.\n- Search lists its results in rows: Channels, On Now, Later Today, Movies and Series first, then other days on TV.\n- Key hints in the Guide show on the first visits only and never cover the programme you are on.",
+      "published": "2026-12-04",
+      "notes": "**New in beta68**\n- Movies and Series keep their categories in a column on the left with a count beside each: Continue Watching, Recently Added, All, then the provider's own. Rest on a title and the top of the screen shows its year, length, genre, rating and plot.\n- Six posters across, always whole rows. Sort and Search sit at the top right, and the order you pick is remembered separately for Movies and Series.\n- A film's page fills its lower half with More Like This, from the same category when nothing else is known.",
       "apks": {
         "arm64-v8a": {
-          "apk": "https://github.com/h3x4d3x4/Observio-Android-Releases/releases/download/v1.0.0-beta67/Observio-Android-1.0.0-beta67-arm64-v8a.apk",
-          "sha256": "8a53e3c2b7b172ee817f7c288f5ba996f400e61166ea190fa05cc371807dc77a",
-          "size": 22491887
+          "apk": "https://github.com/h3x4d3x4/Observio-Android-Releases/releases/download/v1.0.0-beta68/Observio-Android-1.0.0-beta68-arm64-v8a.apk",
+          "sha256": "2a3cd3916e42fbd10673d4b85a5291eed0be8adad0d9b9e1657cd0e0b84ab20e",
+          "size": 22496603
         },
         "armeabi-v7a": {
-          "apk": "https://github.com/h3x4d3x4/Observio-Android-Releases/releases/download/v1.0.0-beta67/Observio-Android-1.0.0-beta67-armeabi-v7a.apk",
-          "sha256": "16a5bb1d845489fb0b85c039bd68e8ba5b2c5e48efed746580fe628382f1ebd6",
-          "size": 20884833
+          "apk": "https://github.com/h3x4d3x4/Observio-Android-Releases/releases/download/v1.0.0-beta68/Observio-Android-1.0.0-beta68-armeabi-v7a.apk",
+          "sha256": "8040d96996c19e2f631a371dd076ee9c28c1e33af43a32bd83be189835f5b1e4",
+          "size": 20889549
         }
       }
     }
