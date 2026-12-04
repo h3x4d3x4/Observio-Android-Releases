@@ -2,24 +2,24 @@
   "schema": 1,
   "channels": {
     "beta": {
-      "versionCode": 69,
-      "versionName": "1.0.0-beta69",
-      "apk": "https://github.com/h3x4d3x4/Observio-Android-Releases/releases/download/v1.0.0-beta69/Observio-Android-1.0.0-beta69.apk",
-      "sha256": "9f61e91220018aa7ce27f907b7dd90962e4f5c66b0254351d8c9b30b53c37ea3",
-      "size": 36375924,
+      "versionCode": 70,
+      "versionName": "1.0.0-beta70",
+      "apk": "https://github.com/h3x4d3x4/Observio-Android-Releases/releases/download/v1.0.0-beta70/Observio-Android-1.0.0-beta70.apk",
+      "sha256": "ad838a88edb8148469a7a5d5e32c46d6fa09539fbc800e28179243dad99ff43f",
+      "size": 36247216,
       "minSdk": 26,
       "published": "2026-12-04",
-      "notes": "**New in beta69**\n- Movies, Series and Search run smoother right after an update.",
+      "notes": "**New in beta70**\n- Smoother on slower TV boxes: the channel schedule opens with less work, times are formatted once instead of per row, and a lighter app mark in the sections column. Nothing else changes.",
       "apks": {
         "arm64-v8a": {
-          "apk": "https://github.com/h3x4d3x4/Observio-Android-Releases/releases/download/v1.0.0-beta69/Observio-Android-1.0.0-beta69-arm64-v8a.apk",
-          "sha256": "99439742a284833feedafb1a3a2eb522643932168f9d581e0fc8cc5eadf8d692",
-          "size": 22497335
+          "apk": "https://github.com/h3x4d3x4/Observio-Android-Releases/releases/download/v1.0.0-beta70/Observio-Android-1.0.0-beta70-arm64-v8a.apk",
+          "sha256": "33d573a49839147f68aee611a8ca760d58291a82164d0d9a31e0cf4b0b2788f9",
+          "size": 22368627
         },
         "armeabi-v7a": {
-          "apk": "https://github.com/h3x4d3x4/Observio-Android-Releases/releases/download/v1.0.0-beta69/Observio-Android-1.0.0-beta69-armeabi-v7a.apk",
-          "sha256": "b65c3eb3fd3c0b7e1b960ef395e7499db114526b43967d0f6d24dbfabfb270d6",
-          "size": 20890281
+          "apk": "https://github.com/h3x4d3x4/Observio-Android-Releases/releases/download/v1.0.0-beta70/Observio-Android-1.0.0-beta70-armeabi-v7a.apk",
+          "sha256": "37adf68720d55659beebe9c6949bf2671175daf3404860ec6683dde402d51959",
+          "size": 20761573
         }
       }
     }
