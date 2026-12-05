@@ -2,24 +2,24 @@
   "schema": 1,
   "channels": {
     "beta": {
-      "versionCode": 73,
-      "versionName": "1.0.0-beta73",
-      "apk": "https://github.com/h3x4d3x4/Observio-Android-Releases/releases/download/v1.0.0-beta73/Observio-Android-1.0.0-beta73.apk",
-      "sha256": "a063420bde907ef3d2f9cdb7aa3af0723fa8af8c4e150fb594c46696d02bd99d",
-      "size": 36254076,
+      "versionCode": 74,
+      "versionName": "1.0.0-beta74",
+      "apk": "https://github.com/h3x4d3x4/Observio-Android-Releases/releases/download/v1.0.0-beta74/Observio-Android-1.0.0-beta74.apk",
+      "sha256": "31a3df81a95996ba2d226169c162077a9f3f389330769b9b8afa03932284dcdf",
+      "size": 36260392,
       "minSdk": 26,
       "published": "2026-12-05",
-      "notes": "**New in beta73**\n- In the channel list over the picture, the playing channel's schedule shows again as the list opens (Schedule Opens by Itself is on again; if you changed it yourself, your choice is kept). The schedule is one list across the days: press Right on a programme to pick a day. The list also opens faster.",
+      "notes": "**New in beta74**\n- Lighter, smaller text on TV, a day column that fits its days, Back that never reopens what it just closed, and catch-up on one-connection subscriptions.",
       "apks": {
         "arm64-v8a": {
-          "apk": "https://github.com/h3x4d3x4/Observio-Android-Releases/releases/download/v1.0.0-beta73/Observio-Android-1.0.0-beta73-arm64-v8a.apk",
-          "sha256": "824d8a371977bdf13266fa485977ecb20e2750c00401cdc9647a1e6c5416eb51",
-          "size": 22375487
+          "apk": "https://github.com/h3x4d3x4/Observio-Android-Releases/releases/download/v1.0.0-beta74/Observio-Android-1.0.0-beta74-arm64-v8a.apk",
+          "sha256": "eea3438b9f126e5f1ed062a9f40d0919423e0bfa3307d4d0281bab516e63b750",
+          "size": 22381803
         },
         "armeabi-v7a": {
-          "apk": "https://github.com/h3x4d3x4/Observio-Android-Releases/releases/download/v1.0.0-beta73/Observio-Android-1.0.0-beta73-armeabi-v7a.apk",
-          "sha256": "16f4478d290deafa0684b56c02b8b81beae4152faf70050b735fcc949aa5451b",
-          "size": 20768433
+          "apk": "https://github.com/h3x4d3x4/Observio-Android-Releases/releases/download/v1.0.0-beta74/Observio-Android-1.0.0-beta74-armeabi-v7a.apk",
+          "sha256": "53c55a42c11dce7c26eec409f39a821581b7adeb7ad68f96e741214161bef630",
+          "size": 20774749
         }
       }
     }
