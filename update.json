@@ -2,24 +2,24 @@
   "schema": 1,
   "channels": {
     "beta": {
-      "versionCode": 70,
-      "versionName": "1.0.0-beta70",
-      "apk": "https://github.com/h3x4d3x4/Observio-Android-Releases/releases/download/v1.0.0-beta70/Observio-Android-1.0.0-beta70.apk",
-      "sha256": "ad838a88edb8148469a7a5d5e32c46d6fa09539fbc800e28179243dad99ff43f",
-      "size": 36247216,
+      "versionCode": 71,
+      "versionName": "1.0.0-beta71",
+      "apk": "https://github.com/h3x4d3x4/Observio-Android-Releases/releases/download/v1.0.0-beta71/Observio-Android-1.0.0-beta71.apk",
+      "sha256": "317b58de0e42757dedbf4ecd334387729c76b3d1210997d87e238cbdf04b194f",
+      "size": 36249888,
       "minSdk": 26,
-      "published": "2026-12-04",
-      "notes": "**New in beta70**\n- Smoother on slower TV boxes: the channel schedule opens with less work, times are formatted once instead of per row, and a lighter app mark in the sections column. Nothing else changes.",
+      "published": "2026-12-05",
+      "notes": "In the channel list over the picture, a channel's schedule and programme card no longer open by themselves: press Right to open them, as before beta64. Prefer them to open on their own? Turn on Schedule Opens by Itself in Settings › Guide & Channels. If you changed that setting yourself, your choice is kept.",
       "apks": {
         "arm64-v8a": {
-          "apk": "https://github.com/h3x4d3x4/Observio-Android-Releases/releases/download/v1.0.0-beta70/Observio-Android-1.0.0-beta70-arm64-v8a.apk",
-          "sha256": "33d573a49839147f68aee611a8ca760d58291a82164d0d9a31e0cf4b0b2788f9",
-          "size": 22368627
+          "apk": "https://github.com/h3x4d3x4/Observio-Android-Releases/releases/download/v1.0.0-beta71/Observio-Android-1.0.0-beta71-arm64-v8a.apk",
+          "sha256": "5c54662eca6d8176c1d4a94c6cc51b4860aac2814238ebd41b3f7dbe357c7e11",
+          "size": 22371299
         },
         "armeabi-v7a": {
-          "apk": "https://github.com/h3x4d3x4/Observio-Android-Releases/releases/download/v1.0.0-beta70/Observio-Android-1.0.0-beta70-armeabi-v7a.apk",
-          "sha256": "37adf68720d55659beebe9c6949bf2671175daf3404860ec6683dde402d51959",
-          "size": 20761573
+          "apk": "https://github.com/h3x4d3x4/Observio-Android-Releases/releases/download/v1.0.0-beta71/Observio-Android-1.0.0-beta71-armeabi-v7a.apk",
+          "sha256": "aaed273ec18afba40b4d6873c598e1b0107a4d35a61d909a05631fc33d1e7bcd",
+          "size": 20764245
         }
       }
     }
