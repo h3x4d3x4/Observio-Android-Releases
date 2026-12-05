@@ -2,24 +2,24 @@
   "schema": 1,
   "channels": {
     "beta": {
-      "versionCode": 74,
-      "versionName": "1.0.0-beta74",
-      "apk": "https://github.com/h3x4d3x4/Observio-Android-Releases/releases/download/v1.0.0-beta74/Observio-Android-1.0.0-beta74.apk",
-      "sha256": "31a3df81a95996ba2d226169c162077a9f3f389330769b9b8afa03932284dcdf",
-      "size": 36260392,
+      "versionCode": 75,
+      "versionName": "1.0.0-beta75",
+      "apk": "https://github.com/h3x4d3x4/Observio-Android-Releases/releases/download/v1.0.0-beta75/Observio-Android-1.0.0-beta75.apk",
+      "sha256": "0357c6d02db5d35188bf81ab305c69d178a9d3eab0b474822cf05ace444d6b21",
+      "size": 36279184,
       "minSdk": 26,
       "published": "2026-12-05",
-      "notes": "**New in beta74**\n- Lighter, smaller text on TV, a day column that fits its days, Back that never reopens what it just closed, and catch-up on one-connection subscriptions.",
+      "notes": "**New in beta75**\n\nOn TV, OK while watching now shows a shorter information band with one slim row: From Start, Audio, Subtitles, Version, Favorite, TV Guide and More, with everything else under More. The band always shows where you are on the progress bar and how far back you can rewind; when you are behind live it says by how much and offers Go Live. On a live channel, Back now opens the TV Guide at the channel you are watching, and ← still opens the channel list; Settings › Remote Control › Back While Watching brings back the old way. In the TV Guide, hold OK on a programme to get its actions (From Start, Replay, Remind, Versions, Favorite, Record), and ↑ from the filter row reaches the action buttons. Catch-up: skipping far ahead or back now works on subscriptions that allow only one connection, and a programme still on air can be skipped up to the present. When the connection of a film or catch-up drops for good, you now get a message with Retry instead of a frozen picture. In Settings, ← on a choice goes back to the categories, and explanations have room for five lines.",
       "apks": {
         "arm64-v8a": {
-          "apk": "https://github.com/h3x4d3x4/Observio-Android-Releases/releases/download/v1.0.0-beta74/Observio-Android-1.0.0-beta74-arm64-v8a.apk",
-          "sha256": "eea3438b9f126e5f1ed062a9f40d0919423e0bfa3307d4d0281bab516e63b750",
-          "size": 22381803
+          "apk": "https://github.com/h3x4d3x4/Observio-Android-Releases/releases/download/v1.0.0-beta75/Observio-Android-1.0.0-beta75-arm64-v8a.apk",
+          "sha256": "396d4f6106226f549a76f17ad61283df0e57cb45798a9008ca9b1c3b41776583",
+          "size": 22400595
         },
         "armeabi-v7a": {
-          "apk": "https://github.com/h3x4d3x4/Observio-Android-Releases/releases/download/v1.0.0-beta74/Observio-Android-1.0.0-beta74-armeabi-v7a.apk",
-          "sha256": "53c55a42c11dce7c26eec409f39a821581b7adeb7ad68f96e741214161bef630",
-          "size": 20774749
+          "apk": "https://github.com/h3x4d3x4/Observio-Android-Releases/releases/download/v1.0.0-beta75/Observio-Android-1.0.0-beta75-armeabi-v7a.apk",
+          "sha256": "1c720ed6dd4c825ad97c0285ebe95cabee1a5879618d5bbf2abe182fffc4afb1",
+          "size": 20793541
         }
       }
     }
