@@ -2,23 +2,23 @@
   "schema": 1,
   "channels": {
     "beta": {
-      "versionCode": 76,
-      "versionName": "1.0.0-beta76",
-      "apk": "https://github.com/h3x4d3x4/Observio-Android-Releases/releases/download/v1.0.0-beta76/Observio-Android-1.0.0-beta76.apk",
-      "sha256": "97088f84812391290f63cf7c28f580c1158d262fa107eea33d5ce7c48c97d79e",
+      "versionCode": 77,
+      "versionName": "1.0.0-beta77",
+      "apk": "https://github.com/h3x4d3x4/Observio-Android-Releases/releases/download/v1.0.0-beta77/Observio-Android-1.0.0-beta77.apk",
+      "sha256": "63b56cd0aa5fd82ed69e9be5920a734d0843b9f08e70836402f47af2d9acf7a4",
       "size": 36297128,
       "minSdk": 26,
       "published": "2026-12-06",
-      "notes": "**New in beta76**\n\nCatch-up on subscriptions that allow only one connection is now dependable: a far skip closes the old stream before it opens the new one and lands on the second you chose, and a skip within what is already loaded is instant. When a catch-up's connection drops, the app reconnects on its own; if it keeps dropping, or the server stops sending, you get a message with Retry instead of a frozen picture, and Retry carries on where you were. A programme that really ends just ends. Back from a catch-up you started on a live channel opens the TV Guide over the replay, which keeps playing, and the band's Next names the programme after the one you are replaying. New: Settings › App Language, with System Default and the seven languages, on every Android version. With Catch-up Detection off, the app no longer asks your provider about archives. When you stop casting a channel, the TV waits until the cast device lets go of the stream before it plays it.",
+      "notes": "On TV, History (hold Up) and the Quick Channel List (hold Down) are now solid panels; History fits its channels and says when you watched each one.",
       "apks": {
         "arm64-v8a": {
-          "apk": "https://github.com/h3x4d3x4/Observio-Android-Releases/releases/download/v1.0.0-beta76/Observio-Android-1.0.0-beta76-arm64-v8a.apk",
-          "sha256": "69087b3c8237a19571e0ccf12c46c5c573a2c5dbcd9a4a1cdd29294ce8fedba1",
+          "apk": "https://github.com/h3x4d3x4/Observio-Android-Releases/releases/download/v1.0.0-beta77/Observio-Android-1.0.0-beta77-arm64-v8a.apk",
+          "sha256": "d12e472ded96ec4dcfb74a5c274b5ab1d302414f0defe1e8e3cfc76fa8494572",
           "size": 22418539
         },
         "armeabi-v7a": {
-          "apk": "https://github.com/h3x4d3x4/Observio-Android-Releases/releases/download/v1.0.0-beta76/Observio-Android-1.0.0-beta76-armeabi-v7a.apk",
-          "sha256": "07d1c58202c7f72b7ebc12b1983fcf74109c56ee5b83b109d23f65843bb73584",
+          "apk": "https://github.com/h3x4d3x4/Observio-Android-Releases/releases/download/v1.0.0-beta77/Observio-Android-1.0.0-beta77-armeabi-v7a.apk",
+          "sha256": "b57f1c578603d154d6454fd867444806e655e290f90d9de4585fc23299c2d987",
           "size": 20811485
         }
       }
