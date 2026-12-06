@@ -2,24 +2,24 @@
   "schema": 1,
   "channels": {
     "beta": {
-      "versionCode": 75,
-      "versionName": "1.0.0-beta75",
-      "apk": "https://github.com/h3x4d3x4/Observio-Android-Releases/releases/download/v1.0.0-beta75/Observio-Android-1.0.0-beta75.apk",
-      "sha256": "0357c6d02db5d35188bf81ab305c69d178a9d3eab0b474822cf05ace444d6b21",
-      "size": 36279184,
+      "versionCode": 76,
+      "versionName": "1.0.0-beta76",
+      "apk": "https://github.com/h3x4d3x4/Observio-Android-Releases/releases/download/v1.0.0-beta76/Observio-Android-1.0.0-beta76.apk",
+      "sha256": "97088f84812391290f63cf7c28f580c1158d262fa107eea33d5ce7c48c97d79e",
+      "size": 36297128,
       "minSdk": 26,
-      "published": "2026-12-05",
-      "notes": "**New in beta75**\n\nOn TV, OK while watching now shows a shorter information band with one slim row: From Start, Audio, Subtitles, Version, Favorite, TV Guide and More, with everything else under More. The band always shows where you are on the progress bar and how far back you can rewind; when you are behind live it says by how much and offers Go Live. On a live channel, Back now opens the TV Guide at the channel you are watching, and ← still opens the channel list; Settings › Remote Control › Back While Watching brings back the old way. In the TV Guide, hold OK on a programme to get its actions (From Start, Replay, Remind, Versions, Favorite, Record), and ↑ from the filter row reaches the action buttons. Catch-up: skipping far ahead or back now works on subscriptions that allow only one connection, and a programme still on air can be skipped up to the present. When the connection of a film or catch-up drops for good, you now get a message with Retry instead of a frozen picture. In Settings, ← on a choice goes back to the categories, and explanations have room for five lines.",
+      "published": "2026-12-06",
+      "notes": "**New in beta76**\n\nCatch-up on subscriptions that allow only one connection is now dependable: a far skip closes the old stream before it opens the new one and lands on the second you chose, and a skip within what is already loaded is instant. When a catch-up's connection drops, the app reconnects on its own; if it keeps dropping, or the server stops sending, you get a message with Retry instead of a frozen picture, and Retry carries on where you were. A programme that really ends just ends. Back from a catch-up you started on a live channel opens the TV Guide over the replay, which keeps playing, and the band's Next names the programme after the one you are replaying. New: Settings › App Language, with System Default and the seven languages, on every Android version. With Catch-up Detection off, the app no longer asks your provider about archives. When you stop casting a channel, the TV waits until the cast device lets go of the stream before it plays it.",
       "apks": {
         "arm64-v8a": {
-          "apk": "https://github.com/h3x4d3x4/Observio-Android-Releases/releases/download/v1.0.0-beta75/Observio-Android-1.0.0-beta75-arm64-v8a.apk",
-          "sha256": "396d4f6106226f549a76f17ad61283df0e57cb45798a9008ca9b1c3b41776583",
-          "size": 22400595
+          "apk": "https://github.com/h3x4d3x4/Observio-Android-Releases/releases/download/v1.0.0-beta76/Observio-Android-1.0.0-beta76-arm64-v8a.apk",
+          "sha256": "69087b3c8237a19571e0ccf12c46c5c573a2c5dbcd9a4a1cdd29294ce8fedba1",
+          "size": 22418539
         },
         "armeabi-v7a": {
-          "apk": "https://github.com/h3x4d3x4/Observio-Android-Releases/releases/download/v1.0.0-beta75/Observio-Android-1.0.0-beta75-armeabi-v7a.apk",
-          "sha256": "1c720ed6dd4c825ad97c0285ebe95cabee1a5879618d5bbf2abe182fffc4afb1",
-          "size": 20793541
+          "apk": "https://github.com/h3x4d3x4/Observio-Android-Releases/releases/download/v1.0.0-beta76/Observio-Android-1.0.0-beta76-armeabi-v7a.apk",
+          "sha256": "07d1c58202c7f72b7ebc12b1983fcf74109c56ee5b83b109d23f65843bb73584",
+          "size": 20811485
         }
       }
     }
